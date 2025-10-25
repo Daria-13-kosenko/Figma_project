@@ -3,6 +3,8 @@
   display: flex;
   gap: 110px;
   padding: 30px 100px;
+  font-family: "Raleway", sans-serif;
+  width: 1920px;
 }
 .cooljobIcon {
   width: 140px;

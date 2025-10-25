@@ -1,6 +1,13 @@
+.main {
+  font-family: "Raleway", sans-serif;
+  width: 1920px;
+}
 .header_low {
   padding: 40px 0;
+  max-width: 1920px;
+  font-family: "Raleway", sans-serif;
 }
+
 .search {
   display: flex;
   gap: 12px;
@@ -12,4 +19,226 @@
 .shape {
   display: block;
   max-width: 100%;
+}
+.heroBox {
+  background-color: #cde7ff;
+}
+.hero {
+  margin: 0 100px;
+  max-width: 1920px;
+  padding: 131px 0;
+}
+.title {
+  font-size: 64px;
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  margin: 0 0 24px;
+  line-height: 1.1;
+  width: 628px;
+  height: 150px;
+  gap: 0;
+}
+.search {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  background: #fff;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+  max-width: 919px;
+  height: 105px;
+  border-radius: 1px;
+}
+.searchField {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-right: 1px solid #e5e7eb;
+  flex: 1 1 0;
+}
+.searchField img {
+  width: 20px;
+  height: 20px;
+  opacity: 0.6;
+}
+.searchField input {
+  border: none;
+  outline: none;
+  font-size: 16px;
+  height: 100px;
+}
+.searchButton {
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  background-color: #274059;
+  border: none;
+  cursor: pointer;
+  width: 214px;
+  height: 100px;
+}
+.shape {
+  position: absolute;
+  top: 13px;
+  left: 870px;
+  width: 1458px;
+  height: 750px;
+  pointer-events: none;
+}
+.brandsSection {
+  position: relative;
+  background: #fff;
+  padding: 55px 101px;
+  width: 1920px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.brandsSection .brandsLabel {
+  margin: 83px 101px;
+  padding: 28px 24px 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+.brands {
+  display: flex;
+  gap: 48px;
+  align-items: center;
+  opacity: 0.9;
+}
+.brandsP {
+  color: #696969cc;
+}
+.brands img {
+  height: 28px;
+  width: auto;
+}
+
+.categories {
+  position: relative;
+  background: #e4f2ff;
+}
+.categoriesTitle {
+  max-width: 1200px;
+  margin: 0 100px;
+  padding: 48px 24px 16px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.grid {
+  max-width: 1200px;
+  margin: 0 55px;
+  padding: 8px 24px 80px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+}
+
+.categoryCard {
+  width: 270px;
+  height: 198px;
+  background-color: #ffffff;
+  margin: 0 100px;
+  box-shadow: 0 6px 18px rgba(20, 40, 42, 0.08);
+  margin: 20px 35px;
+  padding: 30px;
+  display: grid;
+  justify-content: start;
+  gap: 0;
+}
+.categoryCard img {
+  width: 28px;
+  height: 28px;
+  opacity: 0.8;
+  margin: 0;
+}
+.categoryCard p {
+  color: #000000cc;
+  font-size: 16px;
+  line-height: 100%;
+  font-family: "Raleway", sans-serif;
+}
+.categoryCardLast {
+  width: 270px;
+  height: 198px;
+  border: 2px solid #747272a6;
+  margin: 0 100px;
+  box-shadow: 0 20px 40px rgba(30, 50, 52, 0.08);
+  margin: 20px 35px;
+  padding: 25px;
+  display: grid;
+  justify-content: start;
+}
+.categoryCardLast img {
+  width: 28px;
+  height: 28px;
+  opacity: 0.8;
+}
+.newVacancies {
+  background-color: #e4f2ff;
+}
+.headline {
+  max-width: 1200px;
+  margin: 0 83px;
+  padding: 12px 24px 8px;
+}
+.headline h3 {
+  margin: 0 0 6px;
+  font-size: 24px;
+  font-weight: 700;
+  font-family: "Raleway", sans-serif;
+}
+.headline p {
+  margin: 0;
+  font-size: 14px;
+  color: #64748b;
+  font-family: "Raleway", sans-serif;
+}
+.gridVacancies {
+  max-width: 1900px;
+  margin: 12px 83px 0;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px 203px;
+}
+.gridJob {
+  background: #ffffff;
+  border-radius: 1px;
+  box-shadow: 0 10px 16px rgba(15, 23, 42, 0.12);
+  padding: 40px 46px;
+  display: flex;
+  flex-direction: column;
+  width: 433px;
+  height: 350px;
+}
+.vacanciesButton {
+  display: flex;
+  justify-content: center;
+}
+.vacanciesButton button {
+  margin: 91px;
+  background: #1f2937;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 1px;
+  cursor: pointer;
+  width: 236px;
+  height: 63px;
+  padding: 24px 55px;
+}
+.nameJob {
+  color: #8d8d8dcc;
+}
+.styles.pJob {
+  font-size: 22px;
+  font-weight: 700;
+}
+.logoJob {
+  height: 16px;
+  width: auto;
+  font-weight: 600;
+  color: #0f172a;
 }

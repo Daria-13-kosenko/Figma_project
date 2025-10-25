@@ -1,0 +1,35 @@
+.footer {
+  background-color: #52606d;
+  padding: 53px 83px;
+  font-family: "Raleway", sans-serif;
+  width: 1920px;
+}
+.headleCity h1 {
+  color: #fff;
+  font-size: 22px;
+  font-style: bold;
+  font-weight: 700;
+  font-family: "Raleway", sans-serif;
+}
+.cities {
+  margin: 50px 0;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 600;
+}
+.city {
+  display: flex;
+  gap: 110px;
+}
+.city li {
+  list-style-type: none;
+}
+.logoCity {
+  display: flex;
+  justify-content: space-between;
+}
+.socMedia img {
+  width: 26px;
+  height: 22px;
+  margin: 0 20px;
+}

@@ -1,5 +1,7 @@
 import styles from "./styles.module.css";
 import CoolJobIcon from "../../assets/icon/Cooljob.svg";
+import "@fontsource/raleway";
+
 function Header() {
   return (
     <header className={styles.header}>
