@@ -18,6 +18,9 @@ import Patch from "../../assets/icon/patch.svg";
 import Round from "../../assets/icon/round.svg";
 import Sq from "../../assets/icon/Sq.svg";
 import "@fontsource/raleway";
+import Sony2 from "../../assets/icon/Sony2.svg";
+import Facebook2 from "../../assets/icon/facebook2.svg";
+import Cola from "../../assets/icon/Cola.svg";
 
 function Main() {
   return (
@@ -115,87 +118,251 @@ function Main() {
         </div>
         <div className={styles.gridVacancies}>
           <div className={styles.gridJob}>
-            <p className={styles.nameJob}>Финансы</p>
-            <p className={styles.pJob}>
+            <p className={styles.nameJob}>
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle cx="7" cy="7" r="7" fill="#5182FF" />
+              </svg>
+              Финансы
+            </p>
+            <h3 className={styles.pJob}>
               Менеджер по
               <br /> управлению финансами
               <br /> в крупной компании
-            </p>
+            </h3>
             <p className={styles.cityJob}>
-              <img src={Location}></img>Осака, Япония
+              <svg
+                width="14"
+                height="20"
+                viewBox="0 0 14 20"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M1.5 7.01259C1.5 10.0597 3.96497 12.5252 7 12.5252C10.035 12.5252 12.5 10.0597 12.5 7.01259C12.5 3.96553 10.035 1.5 7 1.5C3.96498 1.5 1.5 3.96553 1.5 7.01259ZM5.40646e-07 7.01259C3.83941e-07 10.6222 2.72225 13.5948 6.22221 13.9824V17.2285L7.72221 17.2285V13.9883C11.2489 13.6262 14 10.6413 14 7.01259C14 3.13965 10.866 4.78225e-07 7 3.08078e-07C3.13401 1.37931e-07 7.08784e-07 3.13964 5.40646e-07 7.01259ZM3.2656 19.4659H10.5989L10.5989 17.9659H3.2656V19.4659Z"
+                  fill="#939393"
+                />
+              </svg>
+              Осака, Япония
             </p>
-            <p className={styles.logoJob}>
-              <img src={Sony} />
-              Sony, 3 дня назад
-            </p>
+            <div className={styles.company}>
+              <img src={Sony2} />
+              <p className={styles.logoJob}>Sony, 3 дня назад</p>
+            </div>
           </div>
           <div className={styles.gridJob}>
-            <p className={styles.nameJob}>Продажи</p>
+            <p className={styles.nameJob}>
+              {" "}
+              <svg
+                width="15"
+                height="14"
+                viewBox="0 0 15 14"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <ellipse
+                  cx="7.01617"
+                  cy="7"
+                  rx="7.01617"
+                  ry="7"
+                  fill="#FF51EE"
+                />
+              </svg>
+              Продажи
+            </p>
             <p className={styles.pJob}>
               Специалист по
               <br /> продажам
             </p>
             <p className={styles.cityJob}>
-              <img src={Location}></img>Коясан, Япония
+              <svg
+                width="14"
+                height="20"
+                viewBox="0 0 14 20"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M1.5 7.01259C1.5 10.0597 3.96497 12.5252 7 12.5252C10.035 12.5252 12.5 10.0597 12.5 7.01259C12.5 3.96553 10.035 1.5 7 1.5C3.96498 1.5 1.5 3.96553 1.5 7.01259ZM5.40646e-07 7.01259C3.83941e-07 10.6222 2.72225 13.5948 6.22221 13.9824V17.2285L7.72221 17.2285V13.9883C11.2489 13.6262 14 10.6413 14 7.01259C14 3.13965 10.866 4.78225e-07 7 3.08078e-07C3.13401 1.37931e-07 7.08784e-07 3.13964 5.40646e-07 7.01259ZM3.2656 19.4659H10.5989L10.5989 17.9659H3.2656V19.4659Z"
+                  fill="#939393"
+                />
+              </svg>
+              Коясан, Япония
             </p>
-            <p className={styles.logoJob}>
-              <img src={Facebook} />
-              Facebook, 7 дней назад
-            </p>
+            <div className={styles.company}>
+              <img src={Facebook2} />
+              <p className={styles.logoJob}>Facebook, 7 дней назад</p>
+            </div>
           </div>
           <div className={styles.gridJob}>
-            <p className={styles.nameJob}>Служба поддержки</p>
+            <p className={styles.nameJob}>
+              {" "}
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle cx="7" cy="7" r="7" fill="#58D94D" />
+              </svg>
+              Служба поддержки
+            </p>
             <p className={styles.pJob}>Оператор колл центра</p>
             <p className={styles.cityJob}>
-              <img src={Location}></img>Томаму, Япония
+              <svg
+                width="14"
+                height="20"
+                viewBox="0 0 14 20"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M1.5 7.01259C1.5 10.0597 3.96497 12.5252 7 12.5252C10.035 12.5252 12.5 10.0597 12.5 7.01259C12.5 3.96553 10.035 1.5 7 1.5C3.96498 1.5 1.5 3.96553 1.5 7.01259ZM5.40646e-07 7.01259C3.83941e-07 10.6222 2.72225 13.5948 6.22221 13.9824V17.2285L7.72221 17.2285V13.9883C11.2489 13.6262 14 10.6413 14 7.01259C14 3.13965 10.866 4.78225e-07 7 3.08078e-07C3.13401 1.37931e-07 7.08784e-07 3.13964 5.40646e-07 7.01259ZM3.2656 19.4659H10.5989L10.5989 17.9659H3.2656V19.4659Z"
+                  fill="#939393"
+                />
+              </svg>
+              Томаму, Япония
             </p>
-            <p className={styles.logoJob}>
-              <img src={Coca_cola} />
-              CocaCola, 1 день назад
-            </p>
+            <div className={styles.company}>
+              <img src={Cola} />
+              <p className={styles.logoJob}>CocaCola, 1 день назад</p>
+            </div>
           </div>
           <div className={styles.gridJob}>
-            <p className={styles.nameJob}>Мультимедиа</p>
+            <p className={styles.nameJob}>
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle cx="7" cy="7" r="7" fill="#FF9051" />
+              </svg>
+              Мультимедиа
+            </p>
             <p className={styles.pJob}>
               Системный
               <br /> администратор
             </p>
             <p className={styles.cityJob}>
-              <img src={Location}></img>Токио, Япония
+              <svg
+                width="14"
+                height="20"
+                viewBox="0 0 14 20"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M1.5 7.01259C1.5 10.0597 3.96497 12.5252 7 12.5252C10.035 12.5252 12.5 10.0597 12.5 7.01259C12.5 3.96553 10.035 1.5 7 1.5C3.96498 1.5 1.5 3.96553 1.5 7.01259ZM5.40646e-07 7.01259C3.83941e-07 10.6222 2.72225 13.5948 6.22221 13.9824V17.2285L7.72221 17.2285V13.9883C11.2489 13.6262 14 10.6413 14 7.01259C14 3.13965 10.866 4.78225e-07 7 3.08078e-07C3.13401 1.37931e-07 7.08784e-07 3.13964 5.40646e-07 7.01259ZM3.2656 19.4659H10.5989L10.5989 17.9659H3.2656V19.4659Z"
+                  fill="#939393"
+                />
+              </svg>
+              Токио, Япония
             </p>
-            <p className={styles.logoJob}>
-              <img src={Sony} />
-              Sony, 3 дня назад
-            </p>
+            <div className={styles.company}>
+              <img src={Sony2} />
+              <p className={styles.logoJob}>Sony, 3 дня назад</p>
+            </div>
           </div>
           <div className={styles.gridJob}>
-            <p className={styles.nameJob}>Дизайн</p>
+            <p className={styles.nameJob}>
+              <svg
+                width="15"
+                height="14"
+                viewBox="0 0 15 14"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <ellipse
+                  cx="7.01617"
+                  cy="7"
+                  rx="7.01617"
+                  ry="7"
+                  fill="#F84242"
+                />
+              </svg>
+              Дизайн
+            </p>
             <p className={styles.pJob}>
               Дизайнер интерьера в
               <br /> профессиональную
               <br /> студию в центре города
             </p>
             <p className={styles.cityJob}>
-              <img src={Location}></img>Йокогама, Япония
+              <svg
+                width="14"
+                height="20"
+                viewBox="0 0 14 20"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M1.5 7.01259C1.5 10.0597 3.96497 12.5252 7 12.5252C10.035 12.5252 12.5 10.0597 12.5 7.01259C12.5 3.96553 10.035 1.5 7 1.5C3.96498 1.5 1.5 3.96553 1.5 7.01259ZM5.40646e-07 7.01259C3.83941e-07 10.6222 2.72225 13.5948 6.22221 13.9824V17.2285L7.72221 17.2285V13.9883C11.2489 13.6262 14 10.6413 14 7.01259C14 3.13965 10.866 4.78225e-07 7 3.08078e-07C3.13401 1.37931e-07 7.08784e-07 3.13964 5.40646e-07 7.01259ZM3.2656 19.4659H10.5989L10.5989 17.9659H3.2656V19.4659Z"
+                  fill="#939393"
+                />
+              </svg>
+              Йокогама, Япония
             </p>
-            <p className={styles.logoJob}>
-              <img src={Facebook} />
-              Facebook, 7 дней назад
-            </p>
+            <div className={styles.company}>
+              <img src={Facebook2} />{" "}
+              <p className={styles.logoJob}>Facebook, 7 дней назад</p>
+            </div>
           </div>
           <div className={styles.gridJob}>
-            <p className={styles.nameJob}>Грузоперевозки</p>
+            <p className={styles.nameJob}>
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle cx="7" cy="7" r="7" fill="#383838" />
+              </svg>
+              Грузоперевозки
+            </p>
             <p className={styles.pJob}>
               Водитель на дальние
               <br /> дистанции
             </p>
             <p className={styles.cityJob}>
-              <img src={Location}></img>Кобе, Япония
+              <svg
+                width="14"
+                height="20"
+                viewBox="0 0 14 20"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M1.5 7.01259C1.5 10.0597 3.96497 12.5252 7 12.5252C10.035 12.5252 12.5 10.0597 12.5 7.01259C12.5 3.96553 10.035 1.5 7 1.5C3.96498 1.5 1.5 3.96553 1.5 7.01259ZM5.40646e-07 7.01259C3.83941e-07 10.6222 2.72225 13.5948 6.22221 13.9824V17.2285L7.72221 17.2285V13.9883C11.2489 13.6262 14 10.6413 14 7.01259C14 3.13965 10.866 4.78225e-07 7 3.08078e-07C3.13401 1.37931e-07 7.08784e-07 3.13964 5.40646e-07 7.01259ZM3.2656 19.4659H10.5989L10.5989 17.9659H3.2656V19.4659Z"
+                  fill="#939393"
+                />
+              </svg>
+              Кобе, Япония
             </p>
-            <p className={styles.logoJob}>
-              <img src={Coca_cola} />
-              CocaCola, 1 день назад
-            </p>
+            <div className={styles.company}>
+              <img src={Cola} />{" "}
+              <p className={styles.logoJob}>CocaCola, 1 день назад</p>
+            </div>
           </div>
         </div>
 

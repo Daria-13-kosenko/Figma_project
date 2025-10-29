@@ -75,12 +75,14 @@
   border: none;
   cursor: pointer;
   width: 214px;
-  height: 100px;
+  height: 115px;
+  margin-top: -20px;
+  margin-right: -15px;
 }
 .shape {
   position: absolute;
   top: 13px;
-  left: 870px;
+  left: 770px;
   width: 1458px;
   height: 750px;
   pointer-events: none;
@@ -213,6 +215,40 @@
   width: 433px;
   height: 350px;
 }
+.nameJob {
+  font-size: 14px;
+  color: #8d8d8dcc;
+}
+.nameJob svg {
+  margin-right: 17px;
+  width: 14px;
+  height: 14px;
+}
+.pJob {
+  font-size: 22px;
+  line-height: 1.25;
+  font-weight: 600;
+  margin-top: 40px;
+}
+.cityJob {
+  display: flex;
+  margin-top: 17px;
+  align-items: center;
+  gap: 6px;
+  color: #8d8d8dcc;
+}
+
+.company {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.logoJob {
+  color: #8d8d8dcc;
+  padding: 0 10px;
+}
+
 .vacanciesButton {
   display: flex;
   justify-content: center;
@@ -228,17 +264,4 @@
   width: 236px;
   height: 63px;
   padding: 24px 55px;
-}
-.nameJob {
-  color: #8d8d8dcc;
-}
-.styles.pJob {
-  font-size: 22px;
-  font-weight: 700;
-}
-.logoJob {
-  height: 16px;
-  width: auto;
-  font-weight: 600;
-  color: #0f172a;
 }
